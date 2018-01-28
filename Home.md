@@ -1,5 +1,14 @@
 Welcome to the bigpolicy_eu wiki!
 
+Issues statuses:
+
+new -> wip -> deploy -> test:dev -> test:qa
+
+ * wip - being processed by dev or QA
+ * deploy - ready for deployment.
+ * test:dev - ready for QA test.
+ * test:qa - ready for QA test.
+
 # BigPolicy Feature: 3D Project Publishing
 
 Кожна публікація проекту має мінімум три виміри: https://github.com/rostag/bigpolicy_eu/wiki/Feature:-3D-Project-Publishing
