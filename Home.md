@@ -1,6 +1,6 @@
-Welcome to the bigpolicy_eu wiki!
+Welcome to the BigPolicy wiki!
 
-Issues statuses:
+## Issues workflow and statuses:
 
 new -> wip -> deploy -> test:dev -> test:qa
 
